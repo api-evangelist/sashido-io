@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SashiDo is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sashido.io/
+SashiDo provides a modern backend platform for developers, offering managed services such as data storage, authentication, push notifications, and AI‑assisted code generation. It enables rapid application development with a focus on scalability, security, and integration with popular front‑end frameworks. The platform includes a dashboard, API console, and extensive documentation to help teams build, deploy, and maintain applications efficiently.
+
+**Areas:** Backend · Platform · API · Cloud · DeveloperTools
+
+## SashiDo on APIs.io
+
+Everything profiled for SashiDo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sashido-io/](https://apis.io/providers/sashido-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Management API](https://apis.io/apis/sashido-io/management-api/) — Reference for the SashiDo Management API. Authenticate with a personal access token, then manage apps, builds, deployments, engines, scaling and environment…
+- [SashiDo API](https://apis.io/apis/sashido-io/sashido-io-api/) — SashiDo API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sashido Io Webhooks](https://apis.io/asyncapis/sashido-io/sashido-io-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetAppsRolloutsActiveResponse](https://apis.io/schemas/sashido-io/sashido-io-get-apps-rollouts-active-response/)
+- [GetResponse](https://apis.io/schemas/sashido-io/sashido-io-get-response/)
+- [PostAppsResponse](https://apis.io/schemas/sashido-io/sashido-io-post-apps-response/)
+- [PutAppsAppobjectidEngineRequest](https://apis.io/schemas/sashido-io/sashido-io-put-apps-appobjectid-engine-request/)
+- [PutAppsAppobjectidEnvRequest](https://apis.io/schemas/sashido-io/sashido-io-put-apps-appobjectid-env-request/)
+- [PutAppsAppobjectidScaleRequest](https://apis.io/schemas/sashido-io/sashido-io-put-apps-appobjectid-scale-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sashido Io Context](https://apis.io/jsonld/sashido-io/sashido-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SashiDo API Rules](https://apis.io/rules/sashido-io/sashido-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SashiDo Domain Security](https://apis.io/security/sashido-io/sashido-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SashiDo Plans Pricing](https://apis.io/plans/sashido-io/sashido-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sashido.io/)
+- [Documentation](https://www.sashido.io/en/docs/developers)
+- [Getting started](https://www.sashido.io/en/docs/developers/get-started)
+- [Pricing](https://www.sashido.io/en/pricing/north-america-region)
+- [Support](https://www.sashido.io/en/referral/help)
+- [Changelog](https://www.sashido.io/en/docs/developers/changelog)
+- [Blog](https://www.sashido.io/en/blog)
+- [Terms of service](https://www.sashido.io/en/policies)
+- [Privacy policy](https://www.sashido.io/en/policies)
+- [GitHub](https://github.com/SashiDo)
+- [Status](https://status.sashido.io)
+
+## API Evangelist rating
+
+**Kin Score 53.3** — developing · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 57.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 40.9 |
+
+**Agent readiness 34.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sashido-io/](https://apis.io/providers/sashido-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SashiDo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sashido-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
